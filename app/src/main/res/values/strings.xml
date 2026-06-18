@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hosea Johnson - Contacts Address Book</string>
+
+    <string name="main_title">Hosea Johnson - Contacts Address Book</string>
+    <string name="category_a_names">A Names</string>
+    <string name="contact_list_instruction">Select a contact to view their details.</string>
+
+    <string name="amelia_name">Amelia Adams</string>
+    <string name="amelia_address">4820 Amber Glen Way\nArlington, VA 22201</string>
+    <string name="amelia_phone">(555) 013-2468</string>
+    <string name="amelia_email">amelia.adams@example.com</string>
+
+    <string name="aaron_name">Aaron Anderson</string>
+    <string name="aaron_address">119 Aspen Ridge Drive\nAtlanta, GA 30303</string>
+    <string name="aaron_phone">(555) 017-5832</string>
+    <string name="aaron_email">aaron.anderson@example.com</string>
+
+    <string name="view_details">View Details</string>
+    <string name="contact_details">Contact Details</string>
+    <string name="label_address">Address</string>
+    <string name="label_phone">Phone Number</string>
+    <string name="label_email">Email Address</string>
+
+    <string name="amelia_image_description">Portrait icon for Amelia Adams</string>
+    <string name="aaron_image_description">Portrait icon for Aaron Anderson</string>
+</resources>
